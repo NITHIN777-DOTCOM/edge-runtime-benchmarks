@@ -1,0 +1,48 @@
+############################
+# Compiled binaries
+############################
+*.wasm
+*.out
+*.exe
+
+# Native benchmark binaries
+pan
+fastica
+kalman
+dwt
+fft
+svm
+conv
+
+############################
+# Docker artifacts
+############################
+docker/*.log
+docker/*.img
+docker/*.tar
+
+############################
+# WASI artifacts
+############################
+wasi/*.wasm
+wasi/*.log
+
+############################
+# Benchmark results (hardware-dependent)
+############################
+results/
+
+############################
+# Temporary runtime files
+############################
+input.txt
+*.tmp
+*.log
+
+############################
+# Editor / OS noise
+############################
+*.swp
+*.swo
+.DS_Store
+
